@@ -1,0 +1,21 @@
+.venv/
+void/
+
+# Virtual env
+myenv/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local data
+feedback_log.json
+
+# IDE
+.vscode/
+.idea/
+
+.zip
